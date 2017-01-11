@@ -2,7 +2,7 @@
  
 ![](http://arunblog.in/wp-content/uploads/2014/12/Network-file-sharing.jpg)
  
- **NFS**
+ #NFS
  
  Is a distributed file system protocol originally developed by Sun Microsystems in 1984, allowing a user on a client computer to access files over computer network much like local storage is accessed. It is built on the open network computing remote produce call (ONC RPC) system
  
@@ -24,4 +24,4 @@
  
  **NFSv3:** support 64-bit file sives and files larger than 2gb, also support asynchronous writes on the server.
 
-**NFSv4:** It is the latest version of NFS. mandates strong securty and include stateful protocol. it is the first version developed with the internet engineering task force (IETF)
+ **NFSv4:** It is the latest version of NFS. mandates strong securty and include stateful protocol. it is the first version developed with the internet engineering task force (IETF)
