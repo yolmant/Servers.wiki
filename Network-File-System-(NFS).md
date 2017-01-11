@@ -2,7 +2,7 @@
  
 ![](http://arunblog.in/wp-content/uploads/2014/12/Network-file-sharing.jpg)
  
- #NFS
+ # NFS
  
  Is a distributed file system protocol originally developed by Sun Microsystems in 1984, allowing a user on a client computer to access files over computer network much like local storage is accessed. It is built on the open network computing remote produce call (ONC RPC) system
  
