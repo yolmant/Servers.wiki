@@ -6,15 +6,15 @@
  
  NFS allows a system to share directories and files with others systems throughout the network. NFS allows user to access files remotely as they are local files.
  
-# Advantage:
+# Advantage:#
  
-  ** Local Workstations use less space in the hard disk because it commonly used data can be store on a single machine and remain accessible to the whole network.**
+  * Local Workstations use less space in the hard disk because it commonly used data can be store on a single machine and remain accessible to the whole network.
  
-  ** It isn't necessary for users to have separate boot directories on each machine on the network. Boot directories can be configured on an NFS server and available through the network.**
+  * It isn't necessary for users to have separate boot directories on each machine on the network. Boot directories can be configured on an NFS server and available through the network.
  
-  ** Storage devices such as floppy disks, CDROM drives, and USB devices  can be used by other machines over the network. this reduces the number of removable devices in the network.**
+  * Storage devices such as floppy disks, CDROM drives, and USB devices  can be used by other machines over the network. this reduces the number of removable devices in the network.
  
- #Versions
+ #Versions#
  
  There are 3 useful versions of NFs
 
