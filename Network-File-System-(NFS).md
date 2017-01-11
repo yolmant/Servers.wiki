@@ -2,13 +2,13 @@
  
 ![](http://arunblog.in/wp-content/uploads/2014/12/Network-file-sharing.jpg)
  
- # NFS
+ #NFS
  
  Is a distributed file system protocol originally developed by Sun Microsystems in 1984, allowing a user on a client computer to access files over computer network much like local storage is accessed. It is built on the open network computing remote produce call (ONC RPC) system
  
  NFS allows a system to share directories and files with others systems throughout the network. NFS allows user to access files remotely as they are local files.
  
- # Advantages of NFS:
+ #Advantages of NFS:
  
  * Local Workstations use less space in the hard disk because it commonly used data can be store on a single machine and remain accessible to the whole network.
  
@@ -16,7 +16,7 @@
  
  * Storage devices such as floppy disks, CDROM drives, and USB devices  can be used by other machines over the network. this reduces the number of removable devices in the network.
  
- # Versions
+ #Versions
  
  There are 3 useful versions of NFs
 
