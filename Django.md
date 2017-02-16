@@ -1,0 +1,1 @@
+https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-centos-7#global-install-through-pip
